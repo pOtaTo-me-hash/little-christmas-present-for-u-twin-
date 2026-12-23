@@ -19,7 +19,7 @@ body {
   border-radius: 30px; padding: clamp(22px, 5vw, 42px);
   box-shadow: 0 18px 55px rgba(180, 110, 135, .13);
 }
-.eyebrow { color: var(--deep-pink); text-transform: uppercase; letter-spacing: .18em; font-size: .72rem; font-weight: 700; }
+.eyebrow { color: var(--deep-pink); text-transform: uppercase; letter-spacing: .18em; font-size: 1.5rem; font-weight: 900; }
 h1 { font-family: Georgia, serif; font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.08; margin: 14px 0; }
 h2 { font-family: Georgia, serif; font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 8px 0; }
 .style-doodle { width: min(100%, 440px); max-height: 245px; object-fit: contain; border-radius: 18px; mix-blend-mode: multiply; }
