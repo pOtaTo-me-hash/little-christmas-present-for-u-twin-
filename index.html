@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff2f5">
+  <title>Konnichiwa! Sham has a Little Gift For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="screen intro-screen" id="introScreen">
+      <div class="intro-card">
+        <p class="eyebrow">a tiny surprise, made with love and abs syempre mwaaa!</p>
+        <h1>A simple present<br>prepared for you ♡</h1>
+        <img class="style-doodle" src="assets/doodle-style.webp" alt="Cute doodle cat illustration">
+        <p class="intro-copy">A little something to make you smile today my little honeypotatobunchcutipie.</p>
+        <button class="primary-button" id="openGiftButton">Hurry up open your little gift</button>
+      </div>
+    </section>
+
+    <section class="screen picker-screen hidden" id="pickerScreen">
+      <div class="content-card">
+        <p class="eyebrow">this little surprise is for you</p>
+        <h2>Who's opening her gift?</h2>
+        <p class="subheading">Go find your name, ateccoo. Your little surprise is waiting! ♡</p>
+        <div class="friend-list" id="friendList" aria-label="Choose your name"></div>
+        <p class="tiny-note">Psst… choose your own name so you can see your special surprise.</p>
+      </div>
+    </section>
+
+    <section class="screen bouquet-screen hidden" id="bouquetScreen">
+      <div class="content-card">
+        <p class="eyebrow">I made it just for you bebs</p>
+        <h2 id="bouquetHeading">A little gift for you!</h2>
+        <p class="subheading" id="flowerCaption">A little bunch of flowers hindi abs and biceps kasi hindi ko makuha ang design nun HAHAHA </p>
+        <div class="cat-bouquet-stage">
+          <img class="bouquet-holder" src="assets/bouquet-holder.webp" alt="Cute doodle cat giving a thumbs up">
+          <div class="flower-bunch" id="flowerBunch" aria-hidden="true"></div>
+        </div>
+        <p class="friend-greeting" id="friendGreeting">Hi, bestie!</p>
+        <p class="bouquet-copy">I made this little present just to remind you how proud I am of you, and how loved and appreciated you are mwaaaa.</p>
+        <button class="primary-button" id="readMessageButton">Read your message here na atecco ♡</button>
+        <button class="text-button" id="chooseAgainButton">← Choose another name</button>
+      </div>
+    </section>
+
+    <section class="screen message-screen hidden" id="messageScreen">
+      <div class="message-card">
+        <p class="eyebrow">MERRY CHRISTMAS!</p>
+        <div class="board-wrap">
+          <img src="assets/message-board.webp" alt="Doodle cat holding a blank message board">
+          <div class="board-message">
+            <h2 id="messageTitle">Hi, bestie!</h2>
+            <p id="messageText"></p>
+            <p class="signature" id="messageSignature">With love ♡</p>
+          </div>
+        </div>
+        <button class="text-button" id="backButton">← Back to your bouquet</button>
+        <button class="text-button" id="messageChooseAgainButton">Choose another name</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
